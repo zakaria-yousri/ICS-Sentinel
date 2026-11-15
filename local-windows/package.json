@@ -1,0 +1,14 @@
+{
+  "name": "ics-sentinel-local",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Authenticated Windows SOC dashboard with persistent virtual process sensors and OS network counters",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test \"test/*.test.mjs\""
+  }
+}
